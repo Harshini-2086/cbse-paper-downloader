@@ -65,12 +65,15 @@ cbse_downloader/
 |---|---|---|
 | Python | **3.10+** | `python --version` or `python3 --version` |
 | pip | bundled with Python | `pip --version` |
+<<<<<<< HEAD
 | Internet connection | — | needed at run time |
 
 ### Install Python (if missing)
 
 - **Windows**: Download from [python.org/downloads](https://www.python.org/downloads/).
   During installation, check **"Add Python to PATH"**.
+=======
+>>>>>>> c36ae62 (Update README and project files)
 ---
 
 ## 3. Installation (step-by-step)
