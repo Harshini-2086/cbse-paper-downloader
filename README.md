@@ -1,6 +1,6 @@
 # CBSE Paper Downloader
 
-A Python command-line tool that finds and downloads CBSE Class 10 question papers, marking schemes and sample papers from the official CBSE websites, then sorts them into folders.
+A Python command-line tool that finds and downloads CBSE Class 10 question papers, marking schemes and sample papers from the official CBSE websites, then sorts them into folders. This is a passion project.
 
 ## Features
 
